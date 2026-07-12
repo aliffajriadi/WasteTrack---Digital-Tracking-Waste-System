@@ -1,6 +1,14 @@
+<p align="center">
+  <b>Politeknik Negeri Batam</b><br>
+  Program Studi Teknik Informatika<br>
+  <code>PBL IF4PC-09</code>
+</p>
+
 <h1 align="center">
   <br>
   🗑️ WasteTrack
+  <br>
+  <sub>Digital Tracking Waste System Polibatam</sub>
   <br>
 </h1>
 
@@ -19,7 +27,55 @@
 
 ---
 
+## 👥 Tim Proyek
+
+<table align="center">
+  <thead>
+    <tr>
+      <th>Peran</th>
+      <th>Nama</th>
+      <th>NIM</th>
+      <th>Kontak</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🏆 <b>Ketua Tim</b></td>
+      <td>Alif Fajriadi</td>
+      <td><code>3312401103</code></td>
+      <td><a href="mailto:aliffajriadi@gmail.com">aliffajriadi@gmail.com</a></td>
+    </tr>
+    <tr>
+      <td>👤 <b>Anggota</b></td>
+      <td>Naylah Amirah Az Zikra</td>
+      <td><code>3312401013</code></td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>🎓 <b>Project Manager</b></td>
+      <td>Muchamad Fajri Amirul Nasrullah, S.ST., M.Sc</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>🏢 <b>Project Client</b></td>
+      <td>Windy Stefani, M.Eng.</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<p align="center">
+  <img src="./poster.png" alt="WasteTrack Poster" width="100%" />
+</p>
+
+---
+
 ## 📋 Daftar Isi
+
 
 - [Tentang Proyek](#-tentang-proyek)
 - [Arsitektur Sistem](#-arsitektur-sistem)
