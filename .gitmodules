@@ -1,0 +1,9 @@
+[submodule "web-digital-tracking-waste-system"]
+	path = web-digital-tracking-waste-system
+	url = git@github.com:aliffajriadi/web-digital-tracking-waste-system.git
+[submodule "iot-digital-tracking-waste-system"]
+	path = iot-digital-tracking-waste-system
+	url = git@github.com:aliffajriadi/iot-digital-tracking-waste-system.git
+[submodule "mobile-digital-tracking-waste-system"]
+	path = mobile-digital-tracking-waste-system
+	url = git@github.com:aliffajriadi/mobile-digital-tracking-waste-system.git
